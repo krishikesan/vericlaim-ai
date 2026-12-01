@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/krishikesannn/vericlaim-ai/actions/workflows/ci.yml"><img src="https://github.com/krishikesannn/vericlaim-ai/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+  <a href="https://github.com/krishikesan/vericlaim-ai/actions/workflows/ci.yml"><img src="https://github.com/krishikesan/vericlaim-ai/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
   <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python 3.11 or newer">
   <img src="https://img.shields.io/badge/AI-EfficientNetV2B0%20%2B%20ensemble-5B4BFF" alt="EfficientNetV2B0 and ensemble">
   <img src="https://img.shields.io/badge/Decision-human--in--the--loop-0E7490" alt="Human-in-the-loop">
@@ -27,7 +27,7 @@
 | **Vercel public application** | [Open VeriClaim AI](https://vericlaim-ai-flame.vercel.app/) | Fast public frontend connected to the production API | **Live** |
 | **Vercel Model Lab** | [Test the fraud model](https://vericlaim-ai-flame.vercel.app/#model-lab) | Upload an image and inspect the model, Evidence DNA and comparison results | **Live** |
 | **Railway full-stack service** | [Open Railway deployment](https://vericlaim-ai-production.up.railway.app/) | Python API, model inference and persistent claim state | **Live — primary backend** |
-| **Render cold standby** | [Deploy or manage the backup](https://render.com/deploy?repo=https%3A%2F%2Fgithub.com%2Fkrishikesannn%2Fvericlaim-ai) | Free on-demand backend if the Railway service is unavailable | **Provisioning** |
+| **Render cold standby** | [Deploy or manage the backup](https://render.com/deploy?repo=https%3A%2F%2Fgithub.com%2Fkrishikesan%2Fvericlaim-ai) | Free on-demand backend if the Railway service is unavailable | **Provisioning** |
 
 The Vercel application is the recommended judge-facing link. It sends API requests to the Railway backend, where the trained model, customer portal, staff workflow, Secure Claim Passport and persistent evidence records run. The Render Blueprint is maintained as a cold standby; its final public URL will be added here after its first deployment succeeds.
 

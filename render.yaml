@@ -4,7 +4,7 @@ services:
     runtime: docker
     plan: free
     region: singapore
-    repo: https://github.com/krishikesannn/vericlaim-ai
+    repo: https://github.com/krishikesan/vericlaim-ai
     branch: main
     dockerfilePath: ./Dockerfile
     dockerContext: .
